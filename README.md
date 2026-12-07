@@ -78,4 +78,4 @@ https://github.com/Gangal2002/loan-emi-calculator
 
 Try the Loan EMI Calculator here:
 
-[Open Loan EMI Calculator – Live Website](https://loan-emi-calculator-....vercel.app)
+[Open Loan EMI Calculator – Live Website](https://loan-emi-calculator-xvg1.vercel.app)
