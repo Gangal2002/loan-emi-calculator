@@ -79,3 +79,6 @@ https://github.com/Gangal2002/loan-emi-calculator
 Try the Loan EMI Calculator here:
 
 [Open Loan EMI Calculator – Live Website](https://loan-emi-calculator-xvg1.vercel.app)
+
+Live Demo (CodeSandbox):
+https://codesandbox.io/p/devbox/loan-emi-calculator-forked-fy2mmm?workspaceId=ws_5VcQ63kVaAeKmWiTrk3YMp
