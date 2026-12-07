@@ -73,3 +73,9 @@ The following test scenarios were checked:
 ## Project Repository
 
 https://github.com/Gangal2002/loan-emi-calculator
+
+## Live Demo
+
+Try the Loan EMI Calculator here:
+
+[Open Loan EMI Calculator – Live Demo](https://codesandbox.io/p/devbox/loan-emi-calculator-forked-fy2mmm?workspaceId=ws_5VcQ63kVaAeKmWiTrk3YMp)
